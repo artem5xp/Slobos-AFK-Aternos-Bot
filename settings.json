@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "VensusSMP.aternos.me",
-    "port": 37126,
-    "version": "1.12.2",
+    "ip": "67dash.aternos.me",
+    "port":  27531,
+    "version": "1.21",
     "try-creative": false
   },
   "position": {
